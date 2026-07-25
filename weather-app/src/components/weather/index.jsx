@@ -6,7 +6,8 @@ export default function Weather() {
   const [loading, setLoading] = useState(false);
   const [weatherData, setWeatherData] = useState(null);
 
-  const API_KEY = "ae8ffc25acf10d7cdc58b17d7780c6d2";
+  const API_KEY = import.meta.env.VITE_API_KEY;
+
   async function fetchWeatherdata(city) {
     if (!city.trim()) return;
 
